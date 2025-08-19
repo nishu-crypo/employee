@@ -1,0 +1,15 @@
+# FastAPI and server dependencies
+fastapi
+uvicorn[standard]
+python-multipart
+
+# AI/ML dependencies
+openai-whisper
+torch
+torchaudio
+
+# Data processing
+pydantic
+
+# File handling
+aiofiles
